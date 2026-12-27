@@ -4,6 +4,14 @@ Complete study material, syllabus, journals, project synopsis structure, and **P
 
 ---
 
+## Student Project Showcase & YouTube Demos
+
+- **Synopses, Reports & Video Index (`student-project-synopsis` branch):** [Browse Student Projects](https://github.com/sahilshukla0506/sycs-iot-rkt/blob/student-project-synopsis/student-projects/README.md)
+- **Student Project Demos Playlist (29 videos):** [Watch on YouTube](https://www.youtube.com/playlist?list=PLVT7KyJm9eeU)
+- **Science Exhibition 2026 Highlight Reel (1m 10s):** [Watch on YouTube](https://youtu.be/dzPgscfBqGk) · [Exhibition Playlist](https://www.youtube.com/playlist?list=PLFnH_YM1Kf-M)
+
+---
+
 ## Syllabus & Index
 
 | Document | Description | Link |
