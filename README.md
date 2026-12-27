@@ -8,7 +8,12 @@ Complete study material, syllabus, journals, project synopsis structure, and **P
 
 - **Synopses, Reports & Video Index (`student-project-synopsis` branch):** [Browse Student Projects](https://github.com/sahilshukla0506/sycs-iot-rkt/blob/student-project-synopsis/student-projects/README.md)
 - **Student Project Demos Playlist (29 videos):** [Watch on YouTube](https://www.youtube.com/playlist?list=PLVT7KyJm9eeU)
-- **Science Exhibition 2026 Highlight Reel (1m 10s):** [Watch on YouTube](https://youtu.be/dzPgscfBqGk) · [Exhibition Playlist](https://www.youtube.com/playlist?list=PLFnH_YM1Kf-M)
+- **Science Exhibition & National Science Day 2026 Playlist (5 videos):** [Open Playlist](https://www.youtube.com/playlist?list=PLFnH_YM1Kf-M)
+  - [Principal Visit Highlight Reel (1m 10s)](https://youtu.be/dzPgscfBqGk)
+  - [Top 8 SYCS IoT Demos — 4K Edit (1m 35s)](https://youtu.be/KBLuVc-bHQ0)
+  - [Short Highlight Montage (1m 53s)](https://youtu.be/sZgE-yj71I8)
+  - [Complete Highlights Documentary (3m 57s)](https://youtu.be/rSQHdrynVds)
+  - [Full Archive Walkthrough — 112 Clips + 24 Photos (11m 41s)](https://youtu.be/yNiuUfTERNA)
 
 ---
 
