@@ -17,6 +17,12 @@ Complete study material, syllabus, journals, project synopsis structure, and **P
 
 ---
 
+## Raspberry Pi Lab Kit Setup, Photos & Disk Copy Guide
+
+- **[lab-kit-setup/README.md](lab-kit-setup/README.md)** — hardware photos (`new-kit-carrier-pcb-2026.jpg`, full briefcase kit layout, live GPS test, MQ-2 wiring), verified GPIO pinout table, `raspi-config` + Python 3 `venv` setup, safety checklist, **SD card disk copy guide** (macOS/Windows/Linux), **49 deduplicated Python scripts**, and **5 reference books**.
+
+---
+
 ## Syllabus & Index
 
 | Document | Description | Link |
